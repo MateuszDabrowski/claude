@@ -1,0 +1,28 @@
+{
+  "name": "mateuszdabrowski",
+  "owner": {
+    "name": "Mateusz Dąbrowski",
+    "url": "https://mateuszdabrowski.pl"
+  },
+  "description": "Claude plugins by Mateusz Dąbrowski for Salesforce, Data 360 and Marketing Cloud work.",
+  "plugins": [
+    {
+      "name": "diagramforce",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/MateuszDabrowski/diagramforce.git",
+        "path": "claude-plugin/diagramforce"
+      },
+      "description": "Author importable Diagramforce diagrams - from a description, a screenshot, draw.io or Mermaid, or real Salesforce metadata (Flows, objects, Data 360 mappings, data graphs). Diagramforce is a free browser editor for Salesforce architecture, data models, field mapping and lineage, process flows, Salesforce Flows, org charts, Gantt timelines, UML sequence diagrams and SQL-join Venns.",
+      "homepage": "https://diagramforce.com",
+      "category": "productivity",
+      "tags": [
+        "salesforce",
+        "diagrams",
+        "data-360",
+        "erd",
+        "flow"
+      ]
+    }
+  ]
+}
