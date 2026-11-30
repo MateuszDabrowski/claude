@@ -22,7 +22,12 @@
         "data-360",
         "erd",
         "flow"
-      ]
+      ],
+      "author": {
+        "name": "Mateusz Dąbrowski",
+        "url": "https://mateuszdabrowski.pl"
+      },
+      "displayName": "Diagramforce"
     }
   ]
 }
