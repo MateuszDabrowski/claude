@@ -8,6 +8,7 @@
   "plugins": [
     {
       "name": "diagramforce",
+      "version": "1.28.1",
       "source": {
         "source": "git-subdir",
         "url": "https://github.com/MateuszDabrowski/diagramforce.git",
