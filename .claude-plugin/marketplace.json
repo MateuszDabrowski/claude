@@ -29,6 +29,31 @@
         "url": "https://mateuszdabrowski.pl"
       },
       "displayName": "Diagramforce"
+    },
+    {
+      "name": "sql-studio",
+      "version": "1.5.1",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/MateuszDabrowski/sqlstudio.git",
+        "path": "plugin/sql-studio"
+      },
+      "description": "Write SQL for Marketing Cloud Engagement (MCE) Query Activities with Claude. It checks each query with SQL Studio's lint rules, applies the safe fixes, formats the result, and knows the System Data Views and their fields.",
+      "homepage": "https://mateuszdabrowski.pl/sql-studio/",
+      "category": "productivity",
+      "tags": [
+        "marketing-cloud-engagement",
+        "mce",
+        "sql",
+        "query-activity",
+        "sql-studio",
+        "salesforce"
+      ],
+      "author": {
+        "name": "Mateusz Dąbrowski",
+        "url": "https://mateuszdabrowski.pl"
+      },
+      "displayName": "SQL Studio"
     }
   ]
 }

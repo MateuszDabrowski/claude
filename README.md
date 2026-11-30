@@ -5,6 +5,7 @@ A plugin marketplace for Claude: add it once, then install and update the plugin
 | Plugin | What it does |
 |---|---|
 | [Diagramforce](https://github.com/MateuszDabrowski/diagramforce/tree/main/claude-plugin/diagramforce) | Describe a diagram, or point Claude at your Salesforce org, and get an editable [Diagramforce](https://diagramforce.com) diagram back: architecture, data models, Data 360 mappings, Salesforce Flows, org charts, Gantt timelines, sequence diagrams and SQL-join Venns. |
+| [SQL Studio](https://github.com/MateuszDabrowski/sqlstudio/tree/main/plugin/sql-studio) | Write SQL for Marketing Cloud Engagement Query Activities with Claude: each query is checked against [SQL Studio](https://mateuszdabrowski.pl/sql-studio/)'s lint rules, with the safe fixes applied and the result formatted, and Claude knows the System Data Views and their fields. |
 
 ## Add the marketplace
 
@@ -21,6 +22,7 @@ Then install a plugin from the list. Plugins you add are saved to your Claude ac
 ```bash
 claude plugin marketplace add MateuszDabrowski/claude
 claude plugin install diagramforce@mateuszdabrowski
+claude plugin install sql-studio@mateuszdabrowski
 ```
 
 ## Updates
