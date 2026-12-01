@@ -83,8 +83,6 @@ The whole format of `chords`, `strum` and slot maps is in `build_strum.py`'s usa
 
 ## 4. Guitar Pro route
 
-Strum 1.13.0 and later open a `.gp` file directly, and keep a chord diagram's fingering, palm mutes and the arranger's text, which this script drops. If the user only wants the song in Strum and has 1.13.0 or later, tell them to open the file in Strum. Use the script when they have an older Strum, want to check or fix the result first, or want two sources compared.
-
 ```
 python3 -I scripts/gp_to_strum.py SONG.gp OUTDIR [--artist "Composer"] [--bpm N] [--grid auto|1|2|3|4|8] [--track N]
 ```

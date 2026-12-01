@@ -1,7 +1,7 @@
 {
   "name": "strum",
   "displayName": "Strum",
-  "version": "1.0.0",
+  "version": "1.12.0",
   "description": "Transcribe songs into the Strum app for ukulele and guitar. Claude turns a chord sheet with lyrics, a Guitar Pro file, a PDF or image of a tab, or a text tab into a .strum file, checks it against Strum's import rules, and tells you what it approximated.",
   "author": {
     "name": "Mateusz Dąbrowski",

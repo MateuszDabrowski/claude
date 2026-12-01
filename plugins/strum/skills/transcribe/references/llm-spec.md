@@ -1,4 +1,4 @@
-<!-- Strum .strum file-format specification.
+<!-- Strum .strum file-format specification, for Strum 1.12.0, the version on the App Store.
      Hand this whole file to an LLM (Claude, Gemini, GPT) and ask it to transcribe
      a song into an importable .strum file. Canonical copy lives with the app
      source; this is the public mirror. -->
@@ -546,12 +546,12 @@ they differ only in the pitch of the g string).
 | Major | `C` `C#` `D` `Eb` `E` `F` `F#` `G` `Ab` `A` `Bb` `B` |
 | Minor | `Cm` `C#m` `Dm` `Ebm` `Em` `Fm` `F#m` `Gm` `G#m` `Am` `Bbm` `Bm` |
 | Dominant 7 | `C7` `C#7` `D7` `Eb7` `E7` `F7` `F#7` `G7` `Ab7` `A7` `Bb7` `B7` |
-| Minor 7 | `Cm7` `C#m7` `Dm7` `Ebm7` `Em7` `Fm7` `F#m7` `Gm7` `G#m7` `Am7` `Bbm7` `Bm7` |
+| Minor 7 | `Cm7` `Dm7` `Em7` `Fm7` `Gm7` `Am7` `Bm7` |
 | Major 7 | `Cmaj7` `C#maj7` `Dmaj7` `Ebmaj7` `Emaj7` `Fmaj7` `F#maj7` `Gmaj7` `Abmaj7` `Amaj7` `Bbmaj7` `Bmaj7` |
-| Sus2 | `Csus2` `C#sus2` `Dsus2` `Ebsus2` `Esus2` `Fsus2` `F#sus2` `Gsus2` `Absus2` `Asus2` `Bbsus2` `Bsus2` |
-| Sus4 | `Csus4` `C#sus4` `Dsus4` `Ebsus4` `Esus4` `Fsus4` `F#sus4` `Gsus4` `Absus4` `Asus4` `Bbsus4` `Bsus4` |
-| Diminished | `Cdim` `C#dim` `Ddim` `Ebdim` `Edim` `Fdim` `F#dim` `Gdim` `G#dim` `Adim` `Bbdim` `Bdim` |
-| Augmented | `Caug` `C#aug` `Daug` `Ebaug` `Eaug` `Faug` `F#aug` `Gaug` `Abaug` `Aaug` `Bbaug` `Baug` |
+| Sus2 | `Asus2` `Bsus2` `Bbsus2` `Csus2` `Dsus2` `Esus2` `Fsus2` `Gsus2` |
+| Sus4 | `Asus4` `Bsus4` `Csus4` `Dsus4` `Esus4` `Fsus4` `Gsus4` |
+| Diminished | `Adim` `Bdim` `Cdim` `C#dim` `Ddim` `Edim` `Fdim` `F#dim` `Gdim` |
+| Augmented | `Aaug` `Baug` `Caug` `Daug` `Eaug` `Faug` `Gaug` |
 | Sixth | `C6` `C#6` `D6` `Eb6` `E6` `F6` `F#6` `G6` `Ab6` `A6` `Bb6` `B6` |
 | Add 9 | `Cadd9` `C#add9` `Dadd9` `Ebadd9` `Eadd9` `Fadd9` `F#add9` `Gadd9` `Abadd9` `Aadd9` `Bbadd9` `Badd9` |
 | Power | `C5` `D5` `E5` `F5` `G5` `A5` `B5` |
@@ -573,7 +573,8 @@ Every baritone chord id is the above name prefixed with `b-` — e.g.
 
 Every standard-guitar chord id is the above name prefixed with `g-` — e.g.
 `g-C`, `g-D`, `g-Am`, `g-F`, `g-Bm`, `g-Cmaj7`, `g-G6`, `g-Fadd9`. The
-guitar set covers the ukulele table except the nine rows from Power down.
+guitar set covers the ukulele table except the nine rows from Power down,
+and `Bbsus2` `C#dim` `F#dim`.
 
 #### Guitar, Drop D tuning (prefix `dd-`)
 
@@ -597,9 +598,9 @@ exist (e.g. `D#m`), either substitute the enharmonic (`Ebm`) or define a
 custom chord (§ 7).
 
 **A 6 chord or its minor 7th.** A 6 chord has the notes of the minor 7th
-a minor third below it, and on ukulele `C6` `C#6` `D6` `Eb6` `E6` `F6`
-`F#6` `G6` share their frets with `Am7` `Bbm7` `Bm7` `Cm7` `C#m7` `Dm7`
-`Ebm7` `Em7`. Pin the name your source uses. A beat with those frets and no pin is named after the minor 7th.
+a minor third below it, and on ukulele `C6` `D6` `Eb6` `F6` `G6` share
+their frets with `Am7` `Bm7` `Cm7` `Dm7` `Em7`. Pin the name your source
+uses. A beat with those frets and no pin is named after the minor 7th.
 Guitar 6 chords keep their root in the bass, so none shares an m7's frets.
 
 **Ids added in later versions.** The sharp- and flat-root minors,
@@ -607,10 +608,7 @@ dominant 7ths and major 7ths, and every 6 and add9 except `Fadd9`, on
 ukulele and baritone arrived after Strum 1.10.0. So did the guitar
 sharp- and flat-root dominant 7ths and major 7ths and every guitar 6 and
 add9 chord, `g-Fadd9` included, and on ukulele and baritone the nine rows
-from Power down, with `Bbsus2` `C#dim` `F#dim`. The other sharp- and
-flat-root ids in the Minor 7, Sus2, Sus4, Diminished and Augmented rows
-arrived after Strum 1.12.0 on ukulele, baritone and guitar, and on guitar
-`g-Bbsus2` `g-C#dim` `g-F#dim` with them. An
+from Power down, with `Bbsus2` `C#dim` `F#dim`. An
 older build keeps a pin it doesn't know and still plays the beat's
 `notes`, but shows no chord name or box for it. That is one more reason
 every pinned beat must carry its `notes`.
