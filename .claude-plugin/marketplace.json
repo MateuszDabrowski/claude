@@ -8,13 +8,13 @@
   "plugins": [
     {
       "name": "diagramforce",
-      "version": "1.29.0",
+      "version": "1.29.2",
       "source": {
         "source": "git-subdir",
         "url": "https://github.com/MateuszDabrowski/diagramforce.git",
         "path": "claude-plugin/diagramforce"
       },
-      "description": "Author importable Diagramforce diagrams - from a description, a screenshot, draw.io or Mermaid, or real Salesforce metadata (Flows, objects, Data 360 mappings, data graphs). Diagramforce is a free browser editor for Salesforce architecture, data models, field mapping and lineage, process flows, Salesforce Flows, org charts, Gantt timelines, UML sequence diagrams and SQL-join Venns.",
+      "description": "Author importable Diagramforce diagrams - from a description, a screenshot, draw.io or Mermaid, or real Salesforce metadata (Flows, objects, Agentforce agents, Data 360 mappings, transforms and data graphs, and when a new Data 360 record is usable). Diagramforce is a free browser editor for Salesforce architecture, data models, field mapping and lineage, process flows, Salesforce Flows, org charts, Gantt timelines, UML sequence diagrams and SQL-join Venns.",
       "homepage": "https://diagramforce.com",
       "category": "productivity",
       "tags": [
